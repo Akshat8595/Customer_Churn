@@ -1,0 +1,501 @@
+CustomerID,Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,PaperlessBilling,SeniorCitizen,Churn,Tenure_Month_Group,Is_High_Risk,Is_Loyal,PaymentMethod_Clean,PaperlessBilling_Clean,Contract_Code,PaymentMethod_Short,Join_Date,Join_Year,Join_Month,Join_Month_Name,Join_Day,Join_DayOfWeek,Join_Quarter,Segment_Avg_Charges,Segment_Churn_Rate,Segment_Size
+C00001,6,64,1540,One year,Credit Card,No,1,0,0-12m,0,1,Credit Card,NO,one_year,Credit,2023-11-02,2023,11,November,2,Thursday,4,114.005,0.043,186
+C00002,21,113,1753,Month-to-month,Electronic Check,Yes,1,0,13-24m,0,0,Electronic Check,YES,month-to-month,Electronic,2022-08-09,2022,8,August,9,Tuesday,3,112.829,0.206,170
+C00003,27,31,1455,Two year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,two_year,Credit,2022-02-10,2022,2,February,10,Thursday,1,114.111,0.069,144
+C00004,53,29,7150,Month-to-month,Electronic Check,No,1,0,49-60m,0,1,Electronic Check,NO,month-to-month,Electronic,2019-12-23,2019,12,December,23,Monday,4,112.829,0.206,170
+C00005,16,185,1023,One year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2023-01-06,2023,1,January,6,Friday,1,114.005,0.043,186
+C00006,55,44,7538,Two year,Electronic Check,No,0,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2019-10-24,2019,10,October,24,Thursday,4,114.111,0.069,144
+C00007,66,99,4178,Two year,Bank Transfer,No,1,0,61-72m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2018-11-28,2018,11,November,28,Wednesday,4,114.111,0.069,144
+C00008,61,128,3088,Month-to-month,Bank Transfer,No,1,0,61-72m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-04-27,2019,4,April,27,Saturday,2,112.829,0.206,170
+C00009,64,124,7973,Month-to-month,Credit Card,No,1,0,61-72m,0,1,Credit Card,NO,month-to-month,Credit,2019-01-27,2019,1,January,27,Sunday,1,112.829,0.206,170
+C00010,14,120,5844,One year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-03-07,2023,3,March,7,Tuesday,1,114.005,0.043,186
+C00011,59,57,5168,One year,Credit Card,Yes,0,0,49-60m,0,1,Credit Card,YES,one_year,Credit,2019-06-26,2019,6,June,26,Wednesday,2,114.005,0.043,186
+C00012,7,110,7282,Month-to-month,Electronic Check,No,1,1,0-12m,0,0,Electronic Check,NO,month-to-month,Electronic,2023-10-03,2023,10,October,3,Tuesday,4,112.829,0.206,170
+C00013,53,86,3438,Month-to-month,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-12-23,2019,12,December,23,Monday,4,112.829,0.206,170
+C00014,8,158,6194,Month-to-month,Credit Card,No,1,1,0-12m,1,0,Credit Card,NO,month-to-month,Credit,2023-09-03,2023,9,September,3,Sunday,3,112.829,0.206,170
+C00015,53,58,768,Month-to-month,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,month-to-month,Credit,2019-12-23,2019,12,December,23,Monday,4,112.829,0.206,170
+C00016,65,77,4071,Month-to-month,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2018-12-28,2018,12,December,28,Friday,4,112.829,0.206,170
+C00017,19,187,4874,Two year,Credit Card,No,0,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2022-10-08,2022,10,October,8,Saturday,4,114.111,0.069,144
+C00018,42,101,3736,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-11-17,2020,11,November,17,Tuesday,4,114.005,0.043,186
+C00019,7,156,5389,One year,Bank Transfer,Yes,0,1,0-12m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-10-03,2023,10,October,3,Tuesday,4,114.005,0.043,186
+C00020,26,105,6868,Month-to-month,Bank Transfer,Yes,1,0,25-36m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2022-03-12,2022,3,March,12,Saturday,1,112.829,0.206,170
+C00021,38,137,1000,Month-to-month,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2021-03-17,2021,3,March,17,Wednesday,1,112.829,0.206,170
+C00022,25,120,4855,Two year,Credit Card,Yes,0,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2022-04-11,2022,4,April,11,Monday,2,114.111,0.069,144
+C00023,60,40,1755,One year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-05-27,2019,5,May,27,Monday,2,114.005,0.043,186
+C00024,30,100,3710,Two year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,two_year,Credit,2021-11-12,2021,11,November,12,Friday,4,114.111,0.069,144
+C00025,25,193,7565,Month-to-month,Bank Transfer,No,0,0,25-36m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2022-04-11,2022,4,April,11,Monday,2,112.829,0.206,170
+C00026,47,181,3295,One year,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,one_year,Credit,2020-06-20,2020,6,June,20,Saturday,2,114.005,0.043,186
+C00027,60,101,3741,Month-to-month,Bank Transfer,No,1,0,49-60m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-05-27,2019,5,May,27,Monday,2,112.829,0.206,170
+C00028,20,56,3950,One year,Bank Transfer,No,1,0,13-24m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-09-08,2022,9,September,8,Thursday,3,114.005,0.043,186
+C00029,36,175,3682,One year,Bank Transfer,No,0,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2021-05-16,2021,5,May,16,Sunday,2,114.005,0.043,186
+C00030,34,190,7540,One year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2021-07-15,2021,7,July,15,Thursday,3,114.005,0.043,186
+C00031,28,101,4643,One year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2022-01-11,2022,1,January,11,Tuesday,1,114.005,0.043,186
+C00032,10,196,4825,Month-to-month,Credit Card,Yes,0,1,0-12m,1,0,Credit Card,YES,month-to-month,Credit,2023-07-05,2023,7,July,5,Wednesday,3,112.829,0.206,170
+C00033,43,182,7129,One year,Electronic Check,Yes,0,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2020-10-18,2020,10,October,18,Sunday,4,114.005,0.043,186
+C00034,32,195,7139,One year,Bank Transfer,Yes,1,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-09-13,2021,9,September,13,Monday,3,114.005,0.043,186
+C00035,60,44,1302,One year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-05-27,2019,5,May,27,Monday,2,114.005,0.043,186
+C00036,50,116,690,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00037,37,42,947,Month-to-month,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2021-04-16,2021,4,April,16,Friday,2,112.829,0.206,170
+C00038,62,166,6225,Two year,Electronic Check,Yes,1,0,61-72m,0,1,Electronic Check,YES,two_year,Electronic,2019-03-28,2019,3,March,28,Thursday,1,114.111,0.069,144
+C00039,50,84,858,Month-to-month,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00040,26,151,1952,Two year,Electronic Check,No,0,0,25-36m,0,1,Electronic Check,NO,two_year,Electronic,2022-03-12,2022,3,March,12,Saturday,1,114.111,0.069,144
+C00041,42,20,1950,Two year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,two_year,Credit,2020-11-17,2020,11,November,17,Tuesday,4,114.111,0.069,144
+C00042,7,148,2701,Two year,Credit Card,Yes,0,0,0-12m,0,1,Credit Card,YES,two_year,Credit,2023-10-03,2023,10,October,3,Tuesday,4,114.111,0.069,144
+C00043,63,89,6547,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2019-02-26,2019,2,February,26,Tuesday,1,114.005,0.043,186
+C00044,42,123,3913,Month-to-month,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,month-to-month,Credit,2020-11-17,2020,11,November,17,Tuesday,4,112.829,0.206,170
+C00045,34,93,3344,Two year,Credit Card,Yes,0,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2021-07-15,2021,7,July,15,Thursday,3,114.111,0.069,144
+C00046,32,170,4773,Two year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,two_year,Credit,2021-09-13,2021,9,September,13,Monday,3,114.111,0.069,144
+C00047,22,46,7555,Month-to-month,Bank Transfer,No,1,0,13-24m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2022-07-10,2022,7,July,10,Sunday,3,112.829,0.206,170
+C00048,37,162,3735,Month-to-month,Electronic Check,Yes,1,0,37-48m,0,1,Electronic Check,YES,month-to-month,Electronic,2021-04-16,2021,4,April,16,Friday,2,112.829,0.206,170
+C00049,56,49,3376,Month-to-month,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-09-24,2019,9,September,24,Tuesday,3,112.829,0.206,170
+C00050,49,121,5161,One year,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,114.005,0.043,186
+C00051,71,172,416,Month-to-month,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-07-01,2018,7,July,1,Sunday,3,112.829,0.206,170
+C00052,31,154,7537,Two year,Credit Card,Yes,1,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2021-10-13,2021,10,October,13,Wednesday,4,114.111,0.069,144
+C00053,53,48,1497,One year,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00054,49,68,2615,Month-to-month,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,112.829,0.206,170
+C00055,9,157,7022,Month-to-month,Bank Transfer,No,0,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2023-08-04,2023,8,August,4,Friday,3,112.829,0.206,170
+C00056,47,54,6827,Two year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-06-20,2020,6,June,20,Saturday,2,114.111,0.069,144
+C00057,58,121,3537,One year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-07-26,2019,7,July,26,Friday,3,114.005,0.043,186
+C00058,59,72,7053,Month-to-month,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-06-26,2019,6,June,26,Wednesday,2,112.829,0.206,170
+C00059,36,38,3792,One year,Bank Transfer,Yes,1,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-05-16,2021,5,May,16,Sunday,2,114.005,0.043,186
+C00060,26,182,7074,Month-to-month,Credit Card,No,0,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2022-03-12,2022,3,March,12,Saturday,1,112.829,0.206,170
+C00061,23,187,5608,Month-to-month,Electronic Check,No,1,0,13-24m,0,0,Electronic Check,NO,month-to-month,Electronic,2022-06-10,2022,6,June,10,Friday,2,112.829,0.206,170
+C00062,10,195,4284,Two year,Electronic Check,No,0,1,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.111,0.069,144
+C00063,53,128,5803,One year,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00064,25,176,4496,One year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-04-11,2022,4,April,11,Monday,2,114.005,0.043,186
+C00065,65,180,4142,One year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00066,3,140,2541,One year,Electronic Check,No,1,0,0-12m,0,1,Electronic Check,NO,one_year,Electronic,2024-01-31,2024,1,January,31,Wednesday,1,114.005,0.043,186
+C00067,53,61,3631,One year,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00068,62,62,3016,Two year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,two_year,Credit,2019-03-28,2019,3,March,28,Thursday,1,114.111,0.069,144
+C00069,2,102,1333,Two year,Credit Card,Yes,0,1,0-12m,0,1,Credit Card,YES,two_year,Credit,2024-03-01,2024,3,March,1,Friday,1,114.111,0.069,144
+C00070,53,21,6828,One year,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00071,69,153,1418,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-08-30,2018,8,August,30,Thursday,3,112.829,0.206,170
+C00072,68,153,1930,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2018-09-29,2018,9,September,29,Saturday,3,114.005,0.043,186
+C00073,13,125,3696,Two year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2023-04-06,2023,4,April,6,Thursday,2,114.111,0.069,144
+C00074,2,152,2038,Month-to-month,Bank Transfer,No,0,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2024-03-01,2024,3,March,1,Friday,1,112.829,0.206,170
+C00075,70,77,7593,Two year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,two_year,Electronic,2018-07-31,2018,7,July,31,Tuesday,3,114.111,0.069,144
+C00076,35,170,936,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-06-15,2021,6,June,15,Tuesday,2,114.005,0.043,186
+C00077,4,43,7302,Month-to-month,Credit Card,Yes,0,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2024-01-01,2024,1,January,1,Monday,1,112.829,0.206,170
+C00078,41,109,7937,Two year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.111,0.069,144
+C00079,8,95,3792,One year,Bank Transfer,Yes,1,0,0-12m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-09-03,2023,9,September,3,Sunday,3,114.005,0.043,186
+C00080,47,138,6406,Two year,Credit Card,Yes,0,0,37-48m,0,1,Credit Card,YES,two_year,Credit,2020-06-20,2020,6,June,20,Saturday,2,114.111,0.069,144
+C00081,35,139,5211,Two year,Bank Transfer,No,0,0,25-36m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2021-06-15,2021,6,June,15,Tuesday,2,114.111,0.069,144
+C00082,30,162,3917,One year,Credit Card,No,0,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2021-11-12,2021,11,November,12,Friday,4,114.005,0.043,186
+C00083,27,142,1908,Two year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2022-02-10,2022,2,February,10,Thursday,1,114.111,0.069,144
+C00084,50,141,4412,Month-to-month,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00085,51,136,4725,Two year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-02-21,2020,2,February,21,Friday,1,114.111,0.069,144
+C00086,63,29,7685,Two year,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,two_year,Credit,2019-02-26,2019,2,February,26,Tuesday,1,114.111,0.069,144
+C00087,43,103,2856,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2020-10-18,2020,10,October,18,Sunday,4,114.005,0.043,186
+C00088,40,108,2650,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2021-01-16,2021,1,January,16,Saturday,1,114.005,0.043,186
+C00089,41,177,4075,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.005,0.043,186
+C00090,21,126,7735,One year,Credit Card,Yes,0,0,13-24m,0,1,Credit Card,YES,one_year,Credit,2022-08-09,2022,8,August,9,Tuesday,3,114.005,0.043,186
+C00091,3,188,2422,Two year,Credit Card,No,1,0,0-12m,0,1,Credit Card,NO,two_year,Credit,2024-01-31,2024,1,January,31,Wednesday,1,114.111,0.069,144
+C00092,42,122,1294,Two year,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-11-17,2020,11,November,17,Tuesday,4,114.111,0.069,144
+C00093,18,29,7469,Month-to-month,Electronic Check,Yes,0,0,13-24m,0,0,Electronic Check,YES,month-to-month,Electronic,2022-11-07,2022,11,November,7,Monday,4,112.829,0.206,170
+C00094,55,193,4344,Two year,Bank Transfer,No,1,0,49-60m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2019-10-24,2019,10,October,24,Thursday,4,114.111,0.069,144
+C00095,21,140,3171,One year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2022-08-09,2022,8,August,9,Tuesday,3,114.005,0.043,186
+C00096,20,150,1780,Month-to-month,Electronic Check,Yes,0,0,13-24m,0,0,Electronic Check,YES,month-to-month,Electronic,2022-09-08,2022,9,September,8,Thursday,3,112.829,0.206,170
+C00097,15,40,510,Month-to-month,Bank Transfer,No,0,0,13-24m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2023-02-05,2023,2,February,5,Sunday,1,112.829,0.206,170
+C00098,42,172,1168,Month-to-month,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2020-11-17,2020,11,November,17,Tuesday,4,112.829,0.206,170
+C00099,10,143,3353,Two year,Electronic Check,No,1,1,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.111,0.069,144
+C00100,39,84,7566,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2021-02-15,2021,2,February,15,Monday,1,114.005,0.043,186
+C00101,66,170,1059,Month-to-month,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00102,50,130,1087,One year,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2020-03-22,2020,3,March,22,Sunday,1,114.005,0.043,186
+C00103,44,78,6369,One year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-09-18,2020,9,September,18,Friday,3,114.005,0.043,186
+C00104,7,39,6651,One year,Electronic Check,Yes,1,0,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2023-10-03,2023,10,October,3,Tuesday,4,114.005,0.043,186
+C00105,3,115,5547,Two year,Bank Transfer,No,0,1,0-12m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2024-01-31,2024,1,January,31,Wednesday,1,114.111,0.069,144
+C00106,21,75,7026,Two year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2022-08-09,2022,8,August,9,Tuesday,3,114.111,0.069,144
+C00107,3,59,7111,Month-to-month,Credit Card,Yes,1,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2024-01-31,2024,1,January,31,Wednesday,1,112.829,0.206,170
+C00108,18,56,7925,One year,Electronic Check,No,0,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2022-11-07,2022,11,November,7,Monday,4,114.005,0.043,186
+C00109,48,152,4042,One year,Electronic Check,Yes,1,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2020-05-21,2020,5,May,21,Thursday,2,114.005,0.043,186
+C00110,32,24,2939,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-09-13,2021,9,September,13,Monday,3,114.111,0.069,144
+C00111,41,88,3461,One year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.005,0.043,186
+C00112,55,87,3353,Two year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,two_year,Credit,2019-10-24,2019,10,October,24,Thursday,4,114.111,0.069,144
+C00113,15,102,1746,Month-to-month,Credit Card,No,1,0,13-24m,0,0,Credit Card,NO,month-to-month,Credit,2023-02-05,2023,2,February,5,Sunday,1,112.829,0.206,170
+C00114,31,111,2539,Month-to-month,Credit Card,No,0,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2021-10-13,2021,10,October,13,Wednesday,4,112.829,0.206,170
+C00115,33,160,2315,One year,Bank Transfer,No,0,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2021-08-14,2021,8,August,14,Saturday,3,114.005,0.043,186
+C00116,70,164,5320,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2018-07-31,2018,7,July,31,Tuesday,3,114.005,0.043,186
+C00117,14,187,2225,Two year,Electronic Check,Yes,0,0,13-24m,0,1,Electronic Check,YES,two_year,Electronic,2023-03-07,2023,3,March,7,Tuesday,1,114.111,0.069,144
+C00118,35,98,4023,Two year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2021-06-15,2021,6,June,15,Tuesday,2,114.111,0.069,144
+C00119,56,83,562,Month-to-month,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-09-24,2019,9,September,24,Tuesday,3,112.829,0.206,170
+C00120,62,75,2451,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2019-03-28,2019,3,March,28,Thursday,1,114.005,0.043,186
+C00121,30,107,6906,One year,Credit Card,Yes,1,0,25-36m,0,1,Credit Card,YES,one_year,Credit,2021-11-12,2021,11,November,12,Friday,4,114.005,0.043,186
+C00122,15,147,2687,One year,Electronic Check,No,0,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2023-02-05,2023,2,February,5,Sunday,1,114.005,0.043,186
+C00123,41,114,2419,Two year,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.111,0.069,144
+C00124,27,50,2751,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2022-02-10,2022,2,February,10,Thursday,1,114.111,0.069,144
+C00125,4,177,950,Month-to-month,Credit Card,Yes,0,1,0-12m,1,0,Credit Card,YES,month-to-month,Credit,2024-01-01,2024,1,January,1,Monday,1,112.829,0.206,170
+C00126,62,183,7208,Two year,Electronic Check,Yes,1,0,61-72m,0,1,Electronic Check,YES,two_year,Electronic,2019-03-28,2019,3,March,28,Thursday,1,114.111,0.069,144
+C00127,31,62,5887,One year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2021-10-13,2021,10,October,13,Wednesday,4,114.005,0.043,186
+C00128,13,137,7128,One year,Bank Transfer,Yes,0,0,13-24m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-04-06,2023,4,April,6,Thursday,2,114.005,0.043,186
+C00129,20,179,2692,Month-to-month,Bank Transfer,Yes,1,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2022-09-08,2022,9,September,8,Thursday,3,112.829,0.206,170
+C00130,8,174,3979,Two year,Credit Card,Yes,0,1,0-12m,0,1,Credit Card,YES,two_year,Credit,2023-09-03,2023,9,September,3,Sunday,3,114.111,0.069,144
+C00131,2,125,7858,Month-to-month,Electronic Check,No,1,1,0-12m,1,0,Electronic Check,NO,month-to-month,Electronic,2024-03-01,2024,3,March,1,Friday,1,112.829,0.206,170
+C00132,3,79,891,Month-to-month,Credit Card,No,1,1,0-12m,0,0,Credit Card,NO,month-to-month,Credit,2024-01-31,2024,1,January,31,Wednesday,1,112.829,0.206,170
+C00133,48,92,5908,Two year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-05-21,2020,5,May,21,Thursday,2,114.111,0.069,144
+C00134,15,28,6569,Month-to-month,Credit Card,No,1,0,13-24m,0,0,Credit Card,NO,month-to-month,Credit,2023-02-05,2023,2,February,5,Sunday,1,112.829,0.206,170
+C00135,64,101,5706,Month-to-month,Bank Transfer,Yes,1,0,61-72m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-01-27,2019,1,January,27,Sunday,1,112.829,0.206,170
+C00136,52,152,4318,Two year,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00137,10,134,4476,Month-to-month,Electronic Check,No,0,1,0-12m,1,0,Electronic Check,NO,month-to-month,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,112.829,0.206,170
+C00138,30,188,4095,Two year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-11-12,2021,11,November,12,Friday,4,114.111,0.069,144
+C00139,27,67,3567,Month-to-month,Credit Card,Yes,1,0,25-36m,0,0,Credit Card,YES,month-to-month,Credit,2022-02-10,2022,2,February,10,Thursday,1,112.829,0.206,170
+C00140,2,184,5021,One year,Electronic Check,Yes,1,1,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2024-03-01,2024,3,March,1,Friday,1,114.005,0.043,186
+C00141,46,112,6817,Two year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,two_year,Electronic,2020-07-20,2020,7,July,20,Monday,3,114.111,0.069,144
+C00142,11,115,1713,Two year,Bank Transfer,Yes,1,1,0-12m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2023-06-05,2023,6,June,5,Monday,2,114.111,0.069,144
+C00143,64,167,3677,Month-to-month,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-01-27,2019,1,January,27,Sunday,1,112.829,0.206,170
+C00144,65,47,5540,One year,Bank Transfer,Yes,1,0,61-72m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00145,21,173,7651,Two year,Bank Transfer,Yes,0,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2022-08-09,2022,8,August,9,Tuesday,3,114.111,0.069,144
+C00146,29,42,2058,One year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2021-12-12,2021,12,December,12,Sunday,4,114.005,0.043,186
+C00147,6,133,7448,One year,Credit Card,No,0,1,0-12m,0,1,Credit Card,NO,one_year,Credit,2023-11-02,2023,11,November,2,Thursday,4,114.005,0.043,186
+C00148,34,24,2004,Two year,Bank Transfer,Yes,1,0,25-36m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2021-07-15,2021,7,July,15,Thursday,3,114.111,0.069,144
+C00149,20,114,1250,One year,Bank Transfer,Yes,0,0,13-24m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2022-09-08,2022,9,September,8,Thursday,3,114.005,0.043,186
+C00150,42,132,3139,Month-to-month,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2020-11-17,2020,11,November,17,Tuesday,4,112.829,0.206,170
+C00151,5,105,5965,One year,Credit Card,No,0,1,0-12m,0,1,Credit Card,NO,one_year,Credit,2023-12-02,2023,12,December,2,Saturday,4,114.005,0.043,186
+C00152,45,139,7654,Month-to-month,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,month-to-month,Credit,2020-08-19,2020,8,August,19,Wednesday,3,112.829,0.206,170
+C00153,21,156,6366,Two year,Electronic Check,No,0,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2022-08-09,2022,8,August,9,Tuesday,3,114.111,0.069,144
+C00154,37,158,3355,Two year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,two_year,Electronic,2021-04-16,2021,4,April,16,Friday,2,114.111,0.069,144
+C00155,68,40,5920,Month-to-month,Bank Transfer,Yes,1,0,61-72m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2018-09-29,2018,9,September,29,Saturday,3,112.829,0.206,170
+C00156,26,148,4601,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2022-03-12,2022,3,March,12,Saturday,1,114.005,0.043,186
+C00157,26,78,5632,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2022-03-12,2022,3,March,12,Saturday,1,114.111,0.069,144
+C00158,1,86,7217,Two year,Bank Transfer,Yes,0,0,0-12m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2024-03-31,2024,3,March,31,Sunday,1,114.111,0.069,144
+C00159,47,182,3250,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2020-06-20,2020,6,June,20,Saturday,2,114.005,0.043,186
+C00160,30,154,4096,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-11-12,2021,11,November,12,Friday,4,114.005,0.043,186
+C00161,51,78,984,Month-to-month,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,month-to-month,Electronic,2020-02-21,2020,2,February,21,Friday,1,112.829,0.206,170
+C00162,13,90,347,One year,Electronic Check,Yes,0,0,13-24m,0,1,Electronic Check,YES,one_year,Electronic,2023-04-06,2023,4,April,6,Thursday,2,114.005,0.043,186
+C00163,64,185,3916,One year,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2019-01-27,2019,1,January,27,Sunday,1,114.005,0.043,186
+C00164,60,171,220,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2019-05-27,2019,5,May,27,Monday,2,112.829,0.206,170
+C00165,69,48,3419,One year,Bank Transfer,Yes,1,0,61-72m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2018-08-30,2018,8,August,30,Thursday,3,114.005,0.043,186
+C00166,40,105,791,One year,Credit Card,Yes,0,0,37-48m,0,1,Credit Card,YES,one_year,Credit,2021-01-16,2021,1,January,16,Saturday,1,114.005,0.043,186
+C00167,23,110,6723,Two year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2022-06-10,2022,6,June,10,Friday,2,114.111,0.069,144
+C00168,42,80,5832,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2020-11-17,2020,11,November,17,Tuesday,4,114.005,0.043,186
+C00169,13,99,2938,Month-to-month,Credit Card,No,0,0,13-24m,0,0,Credit Card,NO,month-to-month,Credit,2023-04-06,2023,4,April,6,Thursday,2,112.829,0.206,170
+C00170,24,84,6882,One year,Credit Card,Yes,0,0,13-24m,0,1,Credit Card,YES,one_year,Credit,2022-05-11,2022,5,May,11,Wednesday,2,114.005,0.043,186
+C00171,22,61,5363,Two year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2022-07-10,2022,7,July,10,Sunday,3,114.111,0.069,144
+C00172,10,115,3717,One year,Electronic Check,Yes,0,1,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.005,0.043,186
+C00173,62,160,1811,Month-to-month,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2019-03-28,2019,3,March,28,Thursday,1,112.829,0.206,170
+C00174,5,145,1090,Month-to-month,Credit Card,No,1,1,0-12m,1,0,Credit Card,NO,month-to-month,Credit,2023-12-02,2023,12,December,2,Saturday,4,112.829,0.206,170
+C00175,20,76,6396,Two year,Credit Card,Yes,1,0,13-24m,0,1,Credit Card,YES,two_year,Credit,2022-09-08,2022,9,September,8,Thursday,3,114.111,0.069,144
+C00176,68,67,1797,Two year,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,two_year,Electronic,2018-09-29,2018,9,September,29,Saturday,3,114.111,0.069,144
+C00177,42,50,279,One year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2020-11-17,2020,11,November,17,Tuesday,4,114.005,0.043,186
+C00178,3,180,3232,One year,Bank Transfer,No,0,0,0-12m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2024-01-31,2024,1,January,31,Wednesday,1,114.005,0.043,186
+C00179,68,193,3285,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2018-09-29,2018,9,September,29,Saturday,3,114.005,0.043,186
+C00180,52,39,3233,Two year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00181,4,135,4742,Month-to-month,Credit Card,No,1,1,0-12m,1,0,Credit Card,NO,month-to-month,Credit,2024-01-01,2024,1,January,1,Monday,1,112.829,0.206,170
+C00182,13,64,4297,Month-to-month,Bank Transfer,Yes,1,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2023-04-06,2023,4,April,6,Thursday,2,112.829,0.206,170
+C00183,56,151,735,Two year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2019-09-24,2019,9,September,24,Tuesday,3,114.111,0.069,144
+C00184,61,29,2290,One year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2019-04-27,2019,4,April,27,Saturday,2,114.005,0.043,186
+C00185,47,130,2289,Month-to-month,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2020-06-20,2020,6,June,20,Saturday,2,112.829,0.206,170
+C00186,59,93,7342,Month-to-month,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-06-26,2019,6,June,26,Wednesday,2,112.829,0.206,170
+C00187,47,199,6905,Two year,Electronic Check,Yes,1,0,37-48m,0,1,Electronic Check,YES,two_year,Electronic,2020-06-20,2020,6,June,20,Saturday,2,114.111,0.069,144
+C00188,49,163,3776,One year,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,114.005,0.043,186
+C00189,31,100,4971,One year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2021-10-13,2021,10,October,13,Wednesday,4,114.005,0.043,186
+C00190,52,185,7330,Two year,Credit Card,Yes,0,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00191,46,51,466,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-07-20,2020,7,July,20,Monday,3,114.005,0.043,186
+C00192,43,31,7992,Month-to-month,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,month-to-month,Credit,2020-10-18,2020,10,October,18,Sunday,4,112.829,0.206,170
+C00193,65,158,3712,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00194,71,138,6231,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-07-01,2018,7,July,1,Sunday,3,112.829,0.206,170
+C00195,27,121,4317,One year,Bank Transfer,No,0,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-02-10,2022,2,February,10,Thursday,1,114.005,0.043,186
+C00196,30,133,3029,Month-to-month,Credit Card,Yes,1,0,25-36m,0,0,Credit Card,YES,month-to-month,Credit,2021-11-12,2021,11,November,12,Friday,4,112.829,0.206,170
+C00197,37,152,2750,One year,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,one_year,Credit,2021-04-16,2021,4,April,16,Friday,2,114.005,0.043,186
+C00198,37,34,6987,Month-to-month,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2021-04-16,2021,4,April,16,Friday,2,112.829,0.206,170
+C00199,3,63,1535,Two year,Electronic Check,No,0,0,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2024-01-31,2024,1,January,31,Wednesday,1,114.111,0.069,144
+C00200,42,143,7310,One year,Electronic Check,Yes,0,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2020-11-17,2020,11,November,17,Tuesday,4,114.005,0.043,186
+C00201,50,170,3185,Two year,Electronic Check,No,0,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2020-03-22,2020,3,March,22,Sunday,1,114.111,0.069,144
+C00202,50,169,159,One year,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2020-03-22,2020,3,March,22,Sunday,1,114.005,0.043,186
+C00203,29,189,5035,One year,Credit Card,Yes,1,0,25-36m,0,1,Credit Card,YES,one_year,Credit,2021-12-12,2021,12,December,12,Sunday,4,114.005,0.043,186
+C00204,15,55,5421,Two year,Credit Card,No,0,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2023-02-05,2023,2,February,5,Sunday,1,114.111,0.069,144
+C00205,69,40,3396,Month-to-month,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2018-08-30,2018,8,August,30,Thursday,3,112.829,0.206,170
+C00206,69,94,5765,Month-to-month,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,month-to-month,Electronic,2018-08-30,2018,8,August,30,Thursday,3,112.829,0.206,170
+C00207,57,32,4351,One year,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-08-25,2019,8,August,25,Sunday,3,114.005,0.043,186
+C00208,70,171,4801,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-07-31,2018,7,July,31,Tuesday,3,112.829,0.206,170
+C00209,46,199,4023,Month-to-month,Electronic Check,Yes,0,0,37-48m,0,1,Electronic Check,YES,month-to-month,Electronic,2020-07-20,2020,7,July,20,Monday,3,112.829,0.206,170
+C00210,65,82,7742,Two year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,two_year,Credit,2018-12-28,2018,12,December,28,Friday,4,114.111,0.069,144
+C00211,65,113,2956,Month-to-month,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2018-12-28,2018,12,December,28,Friday,4,112.829,0.206,170
+C00212,51,160,4278,Two year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,two_year,Credit,2020-02-21,2020,2,February,21,Friday,1,114.111,0.069,144
+C00213,44,59,1893,Month-to-month,Credit Card,Yes,0,0,37-48m,0,1,Credit Card,YES,month-to-month,Credit,2020-09-18,2020,9,September,18,Friday,3,112.829,0.206,170
+C00214,7,142,3099,Month-to-month,Bank Transfer,No,1,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2023-10-03,2023,10,October,3,Tuesday,4,112.829,0.206,170
+C00215,59,29,1393,One year,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2019-06-26,2019,6,June,26,Wednesday,2,114.005,0.043,186
+C00216,8,102,2161,One year,Bank Transfer,Yes,1,0,0-12m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-09-03,2023,9,September,3,Sunday,3,114.005,0.043,186
+C00217,10,152,5250,Month-to-month,Credit Card,Yes,1,1,0-12m,1,0,Credit Card,YES,month-to-month,Credit,2023-07-05,2023,7,July,5,Wednesday,3,112.829,0.206,170
+C00218,67,182,6193,Two year,Bank Transfer,Yes,0,0,61-72m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2018-10-29,2018,10,October,29,Monday,4,114.111,0.069,144
+C00219,45,177,3091,One year,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2020-08-19,2020,8,August,19,Wednesday,3,114.005,0.043,186
+C00220,33,198,2226,Two year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2021-08-14,2021,8,August,14,Saturday,3,114.111,0.069,144
+C00221,57,118,5412,Two year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,two_year,Credit,2019-08-25,2019,8,August,25,Sunday,3,114.111,0.069,144
+C00222,67,37,1247,Month-to-month,Credit Card,No,1,0,61-72m,0,1,Credit Card,NO,month-to-month,Credit,2018-10-29,2018,10,October,29,Monday,4,112.829,0.206,170
+C00223,31,70,1256,Month-to-month,Credit Card,No,0,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2021-10-13,2021,10,October,13,Wednesday,4,112.829,0.206,170
+C00224,19,43,6118,One year,Electronic Check,Yes,0,0,13-24m,0,1,Electronic Check,YES,one_year,Electronic,2022-10-08,2022,10,October,8,Saturday,4,114.005,0.043,186
+C00225,40,156,7024,One year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2021-01-16,2021,1,January,16,Saturday,1,114.005,0.043,186
+C00226,24,142,7012,One year,Credit Card,Yes,0,0,13-24m,0,1,Credit Card,YES,one_year,Credit,2022-05-11,2022,5,May,11,Wednesday,2,114.005,0.043,186
+C00227,57,123,5830,Month-to-month,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-08-25,2019,8,August,25,Sunday,3,112.829,0.206,170
+C00228,53,183,4023,Two year,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,two_year,Electronic,2019-12-23,2019,12,December,23,Monday,4,114.111,0.069,144
+C00229,24,32,1635,One year,Bank Transfer,No,1,0,13-24m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-05-11,2022,5,May,11,Wednesday,2,114.005,0.043,186
+C00230,32,149,5477,Two year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2021-09-13,2021,9,September,13,Monday,3,114.111,0.069,144
+C00231,33,99,3225,One year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2021-08-14,2021,8,August,14,Saturday,3,114.005,0.043,186
+C00232,20,151,2681,One year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,one_year,Credit,2022-09-08,2022,9,September,8,Thursday,3,114.005,0.043,186
+C00233,12,52,7459,Two year,Electronic Check,No,0,0,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2023-05-06,2023,5,May,6,Saturday,2,114.111,0.069,144
+C00234,61,24,217,One year,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,one_year,Electronic,2019-04-27,2019,4,April,27,Saturday,2,114.005,0.043,186
+C00235,65,94,7183,One year,Bank Transfer,No,1,0,61-72m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00236,13,115,6305,Two year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2023-04-06,2023,4,April,6,Thursday,2,114.111,0.069,144
+C00237,61,51,810,One year,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-04-27,2019,4,April,27,Saturday,2,114.005,0.043,186
+C00238,33,151,6705,Month-to-month,Bank Transfer,No,1,0,25-36m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2021-08-14,2021,8,August,14,Saturday,3,112.829,0.206,170
+C00239,21,138,6404,Two year,Credit Card,Yes,1,0,13-24m,0,1,Credit Card,YES,two_year,Credit,2022-08-09,2022,8,August,9,Tuesday,3,114.111,0.069,144
+C00240,56,108,6378,Two year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2019-09-24,2019,9,September,24,Tuesday,3,114.111,0.069,144
+C00241,69,121,7669,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2018-08-30,2018,8,August,30,Thursday,3,114.005,0.043,186
+C00242,16,196,7704,Two year,Electronic Check,No,0,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2023-01-06,2023,1,January,6,Friday,1,114.111,0.069,144
+C00243,28,33,1099,Two year,Credit Card,No,1,0,25-36m,0,1,Credit Card,NO,two_year,Credit,2022-01-11,2022,1,January,11,Tuesday,1,114.111,0.069,144
+C00244,53,123,4561,One year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00245,23,104,2991,Two year,Electronic Check,No,0,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2022-06-10,2022,6,June,10,Friday,2,114.111,0.069,144
+C00246,15,60,3032,Month-to-month,Bank Transfer,No,1,0,13-24m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2023-02-05,2023,2,February,5,Sunday,1,112.829,0.206,170
+C00247,43,130,6856,One year,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2020-10-18,2020,10,October,18,Sunday,4,114.005,0.043,186
+C00248,60,48,4747,One year,Bank Transfer,No,1,0,49-60m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-05-27,2019,5,May,27,Monday,2,114.005,0.043,186
+C00249,48,79,3083,One year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-05-21,2020,5,May,21,Thursday,2,114.005,0.043,186
+C00250,58,90,3841,Two year,Electronic Check,No,1,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2019-07-26,2019,7,July,26,Friday,3,114.111,0.069,144
+C00251,24,48,1639,Month-to-month,Electronic Check,Yes,0,0,13-24m,0,0,Electronic Check,YES,month-to-month,Electronic,2022-05-11,2022,5,May,11,Wednesday,2,112.829,0.206,170
+C00252,9,138,515,Two year,Credit Card,No,0,1,0-12m,0,1,Credit Card,NO,two_year,Credit,2023-08-04,2023,8,August,4,Friday,3,114.111,0.069,144
+C00253,55,71,1965,Two year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2019-10-24,2019,10,October,24,Thursday,4,114.111,0.069,144
+C00254,26,182,3882,Month-to-month,Electronic Check,Yes,0,0,25-36m,0,0,Electronic Check,YES,month-to-month,Electronic,2022-03-12,2022,3,March,12,Saturday,1,112.829,0.206,170
+C00255,31,88,4230,Two year,Electronic Check,No,1,0,25-36m,0,1,Electronic Check,NO,two_year,Electronic,2021-10-13,2021,10,October,13,Wednesday,4,114.111,0.069,144
+C00256,29,178,7961,Two year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-12-12,2021,12,December,12,Sunday,4,114.111,0.069,144
+C00257,65,30,6769,Month-to-month,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,month-to-month,Credit,2018-12-28,2018,12,December,28,Friday,4,112.829,0.206,170
+C00258,50,120,1839,Two year,Credit Card,Yes,0,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2020-03-22,2020,3,March,22,Sunday,1,114.111,0.069,144
+C00259,54,191,6674,Two year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,two_year,Credit,2019-11-23,2019,11,November,23,Saturday,4,114.111,0.069,144
+C00260,31,85,1935,One year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2021-10-13,2021,10,October,13,Wednesday,4,114.005,0.043,186
+C00261,49,41,7108,Two year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,114.111,0.069,144
+C00262,44,176,4069,Two year,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-09-18,2020,9,September,18,Friday,3,114.111,0.069,144
+C00263,1,39,2429,Month-to-month,Credit Card,Yes,1,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2024-03-31,2024,3,March,31,Sunday,1,112.829,0.206,170
+C00264,71,156,812,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2018-07-01,2018,7,July,1,Sunday,3,114.005,0.043,186
+C00265,34,172,1619,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-07-15,2021,7,July,15,Thursday,3,114.111,0.069,144
+C00266,6,115,1677,Two year,Bank Transfer,Yes,1,0,0-12m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2023-11-02,2023,11,November,2,Thursday,4,114.111,0.069,144
+C00267,29,92,1792,Month-to-month,Credit Card,Yes,0,0,25-36m,0,0,Credit Card,YES,month-to-month,Credit,2021-12-12,2021,12,December,12,Sunday,4,112.829,0.206,170
+C00268,69,177,2153,Two year,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2018-08-30,2018,8,August,30,Thursday,3,114.111,0.069,144
+C00269,19,63,1186,Two year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2022-10-08,2022,10,October,8,Saturday,4,114.111,0.069,144
+C00270,43,81,7187,Two year,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,two_year,Credit,2020-10-18,2020,10,October,18,Sunday,4,114.111,0.069,144
+C00271,8,160,7182,Month-to-month,Bank Transfer,No,1,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2023-09-03,2023,9,September,3,Sunday,3,112.829,0.206,170
+C00272,43,85,6192,One year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,one_year,Credit,2020-10-18,2020,10,October,18,Sunday,4,114.005,0.043,186
+C00273,29,64,6131,One year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2021-12-12,2021,12,December,12,Sunday,4,114.005,0.043,186
+C00274,67,142,1008,Month-to-month,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-10-29,2018,10,October,29,Monday,4,112.829,0.206,170
+C00275,66,196,2989,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00276,49,94,4521,One year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,114.005,0.043,186
+C00277,58,174,1493,Two year,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,two_year,Credit,2019-07-26,2019,7,July,26,Friday,3,114.111,0.069,144
+C00278,3,72,4282,One year,Credit Card,Yes,0,0,0-12m,0,1,Credit Card,YES,one_year,Credit,2024-01-31,2024,1,January,31,Wednesday,1,114.005,0.043,186
+C00279,66,128,7087,One year,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,one_year,Electronic,2018-11-28,2018,11,November,28,Wednesday,4,114.005,0.043,186
+C00280,57,43,6209,Two year,Bank Transfer,No,1,0,49-60m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2019-08-25,2019,8,August,25,Sunday,3,114.111,0.069,144
+C00281,17,25,7759,Two year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2022-12-07,2022,12,December,7,Wednesday,4,114.111,0.069,144
+C00282,18,158,7475,Two year,Electronic Check,Yes,0,0,13-24m,0,1,Electronic Check,YES,two_year,Electronic,2022-11-07,2022,11,November,7,Monday,4,114.111,0.069,144
+C00283,2,56,7493,Month-to-month,Electronic Check,No,1,1,0-12m,0,0,Electronic Check,NO,month-to-month,Electronic,2024-03-01,2024,3,March,1,Friday,1,112.829,0.206,170
+C00284,13,94,261,Month-to-month,Bank Transfer,Yes,0,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2023-04-06,2023,4,April,6,Thursday,2,112.829,0.206,170
+C00285,26,171,6538,Two year,Credit Card,Yes,0,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2022-03-12,2022,3,March,12,Saturday,1,114.111,0.069,144
+C00286,48,80,6186,Month-to-month,Electronic Check,Yes,1,0,37-48m,0,1,Electronic Check,YES,month-to-month,Electronic,2020-05-21,2020,5,May,21,Thursday,2,112.829,0.206,170
+C00287,11,60,627,One year,Electronic Check,No,0,0,0-12m,0,1,Electronic Check,NO,one_year,Electronic,2023-06-05,2023,6,June,5,Monday,2,114.005,0.043,186
+C00288,42,83,1173,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-11-17,2020,11,November,17,Tuesday,4,114.005,0.043,186
+C00289,22,58,6472,One year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2022-07-10,2022,7,July,10,Sunday,3,114.005,0.043,186
+C00290,57,123,5518,One year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,one_year,Credit,2019-08-25,2019,8,August,25,Sunday,3,114.005,0.043,186
+C00291,63,177,5573,One year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2019-02-26,2019,2,February,26,Tuesday,1,114.005,0.043,186
+C00292,65,59,6420,Two year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,two_year,Credit,2018-12-28,2018,12,December,28,Friday,4,114.111,0.069,144
+C00293,13,140,727,One year,Bank Transfer,Yes,0,0,13-24m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-04-06,2023,4,April,6,Thursday,2,114.005,0.043,186
+C00294,70,128,5423,Month-to-month,Bank Transfer,Yes,0,0,61-72m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2018-07-31,2018,7,July,31,Tuesday,3,112.829,0.206,170
+C00295,6,59,6657,Two year,Credit Card,No,0,0,0-12m,0,1,Credit Card,NO,two_year,Credit,2023-11-02,2023,11,November,2,Thursday,4,114.111,0.069,144
+C00296,66,44,1995,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2018-11-28,2018,11,November,28,Wednesday,4,114.005,0.043,186
+C00297,15,163,4659,Month-to-month,Credit Card,No,0,0,13-24m,0,0,Credit Card,NO,month-to-month,Credit,2023-02-05,2023,2,February,5,Sunday,1,112.829,0.206,170
+C00298,66,136,7139,Month-to-month,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00299,47,193,5219,Two year,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,two_year,Credit,2020-06-20,2020,6,June,20,Saturday,2,114.111,0.069,144
+C00300,26,93,3151,One year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2022-03-12,2022,3,March,12,Saturday,1,114.005,0.043,186
+C00301,14,176,5655,One year,Credit Card,Yes,1,0,13-24m,0,1,Credit Card,YES,one_year,Credit,2023-03-07,2023,3,March,7,Tuesday,1,114.005,0.043,186
+C00302,65,84,1193,Month-to-month,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-12-28,2018,12,December,28,Friday,4,112.829,0.206,170
+C00303,58,128,7204,Month-to-month,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-07-26,2019,7,July,26,Friday,3,112.829,0.206,170
+C00304,21,179,840,One year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2022-08-09,2022,8,August,9,Tuesday,3,114.005,0.043,186
+C00305,61,61,7474,Month-to-month,Credit Card,No,1,0,61-72m,0,1,Credit Card,NO,month-to-month,Credit,2019-04-27,2019,4,April,27,Saturday,2,112.829,0.206,170
+C00306,11,88,7410,One year,Credit Card,No,0,0,0-12m,0,1,Credit Card,NO,one_year,Credit,2023-06-05,2023,6,June,5,Monday,2,114.005,0.043,186
+C00307,20,107,2288,Two year,Bank Transfer,Yes,1,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2022-09-08,2022,9,September,8,Thursday,3,114.111,0.069,144
+C00308,55,169,1513,Two year,Electronic Check,No,0,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2019-10-24,2019,10,October,24,Thursday,4,114.111,0.069,144
+C00309,9,149,1431,Month-to-month,Electronic Check,No,0,1,0-12m,1,0,Electronic Check,NO,month-to-month,Electronic,2023-08-04,2023,8,August,4,Friday,3,112.829,0.206,170
+C00310,41,98,7631,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.005,0.043,186
+C00311,58,72,6062,Month-to-month,Bank Transfer,No,0,0,49-60m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-07-26,2019,7,July,26,Friday,3,112.829,0.206,170
+C00312,61,177,5838,Month-to-month,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2019-04-27,2019,4,April,27,Saturday,2,112.829,0.206,170
+C00313,32,100,7901,One year,Credit Card,Yes,0,0,25-36m,0,1,Credit Card,YES,one_year,Credit,2021-09-13,2021,9,September,13,Monday,3,114.005,0.043,186
+C00314,46,192,169,Month-to-month,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2020-07-20,2020,7,July,20,Monday,3,112.829,0.206,170
+C00315,28,185,4320,One year,Credit Card,No,0,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2022-01-11,2022,1,January,11,Tuesday,1,114.005,0.043,186
+C00316,39,166,805,One year,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,one_year,Credit,2021-02-15,2021,2,February,15,Monday,1,114.005,0.043,186
+C00317,61,99,6541,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2019-04-27,2019,4,April,27,Saturday,2,112.829,0.206,170
+C00318,38,63,5531,Month-to-month,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2021-03-17,2021,3,March,17,Wednesday,1,112.829,0.206,170
+C00319,34,90,7911,Month-to-month,Electronic Check,No,0,0,25-36m,0,0,Electronic Check,NO,month-to-month,Electronic,2021-07-15,2021,7,July,15,Thursday,3,112.829,0.206,170
+C00320,43,63,4351,Two year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-10-18,2020,10,October,18,Sunday,4,114.111,0.069,144
+C00321,25,156,3381,One year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-04-11,2022,4,April,11,Monday,2,114.005,0.043,186
+C00322,52,60,2095,Two year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00323,18,147,2845,Month-to-month,Bank Transfer,Yes,0,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2022-11-07,2022,11,November,7,Monday,4,112.829,0.206,170
+C00324,9,55,4064,Month-to-month,Bank Transfer,Yes,0,1,0-12m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2023-08-04,2023,8,August,4,Friday,3,112.829,0.206,170
+C00325,57,80,177,One year,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-08-25,2019,8,August,25,Sunday,3,114.005,0.043,186
+C00326,45,125,5533,One year,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,one_year,Credit,2020-08-19,2020,8,August,19,Wednesday,3,114.005,0.043,186
+C00327,51,98,6795,Two year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2020-02-21,2020,2,February,21,Friday,1,114.111,0.069,144
+C00328,57,115,7867,Month-to-month,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,month-to-month,Electronic,2019-08-25,2019,8,August,25,Sunday,3,112.829,0.206,170
+C00329,29,90,2039,One year,Credit Card,No,0,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2021-12-12,2021,12,December,12,Sunday,4,114.005,0.043,186
+C00330,50,151,3525,One year,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2020-03-22,2020,3,March,22,Sunday,1,114.005,0.043,186
+C00331,25,180,6676,Two year,Electronic Check,No,1,0,25-36m,0,1,Electronic Check,NO,two_year,Electronic,2022-04-11,2022,4,April,11,Monday,2,114.111,0.069,144
+C00332,55,84,4026,Month-to-month,Credit Card,Yes,0,0,49-60m,0,1,Credit Card,YES,month-to-month,Credit,2019-10-24,2019,10,October,24,Thursday,4,112.829,0.206,170
+C00333,31,40,7644,One year,Credit Card,No,0,0,25-36m,0,1,Credit Card,NO,one_year,Credit,2021-10-13,2021,10,October,13,Wednesday,4,114.005,0.043,186
+C00334,11,185,7387,One year,Bank Transfer,Yes,0,0,0-12m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2023-06-05,2023,6,June,5,Monday,2,114.005,0.043,186
+C00335,43,70,1690,Month-to-month,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2020-10-18,2020,10,October,18,Sunday,4,112.829,0.206,170
+C00336,18,188,2878,Month-to-month,Electronic Check,No,0,0,13-24m,0,0,Electronic Check,NO,month-to-month,Electronic,2022-11-07,2022,11,November,7,Monday,4,112.829,0.206,170
+C00337,9,24,3090,Two year,Electronic Check,No,1,0,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2023-08-04,2023,8,August,4,Friday,3,114.111,0.069,144
+C00338,6,161,458,Month-to-month,Electronic Check,Yes,0,1,0-12m,1,0,Electronic Check,YES,month-to-month,Electronic,2023-11-02,2023,11,November,2,Thursday,4,112.829,0.206,170
+C00339,28,95,6110,One year,Electronic Check,No,1,0,25-36m,0,1,Electronic Check,NO,one_year,Electronic,2022-01-11,2022,1,January,11,Tuesday,1,114.005,0.043,186
+C00340,4,20,5182,Two year,Bank Transfer,Yes,1,0,0-12m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2024-01-01,2024,1,January,1,Monday,1,114.111,0.069,144
+C00341,68,46,7768,Month-to-month,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,month-to-month,Electronic,2018-09-29,2018,9,September,29,Saturday,3,112.829,0.206,170
+C00342,58,142,1452,One year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,one_year,Credit,2019-07-26,2019,7,July,26,Friday,3,114.005,0.043,186
+C00343,67,67,1052,Month-to-month,Electronic Check,Yes,1,0,61-72m,0,1,Electronic Check,YES,month-to-month,Electronic,2018-10-29,2018,10,October,29,Monday,4,112.829,0.206,170
+C00344,32,80,2998,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-09-13,2021,9,September,13,Monday,3,114.111,0.069,144
+C00345,65,29,3138,One year,Bank Transfer,No,1,0,61-72m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00346,10,89,6631,Month-to-month,Electronic Check,No,0,1,0-12m,0,0,Electronic Check,NO,month-to-month,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,112.829,0.206,170
+C00347,65,178,4809,One year,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,one_year,Electronic,2018-12-28,2018,12,December,28,Friday,4,114.005,0.043,186
+C00348,3,129,7607,Month-to-month,Bank Transfer,No,1,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2024-01-31,2024,1,January,31,Wednesday,1,112.829,0.206,170
+C00349,32,138,714,One year,Electronic Check,No,0,0,25-36m,0,1,Electronic Check,NO,one_year,Electronic,2021-09-13,2021,9,September,13,Monday,3,114.005,0.043,186
+C00350,54,181,6354,Month-to-month,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,month-to-month,Electronic,2019-11-23,2019,11,November,23,Saturday,4,112.829,0.206,170
+C00351,57,187,774,One year,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2019-08-25,2019,8,August,25,Sunday,3,114.005,0.043,186
+C00352,34,38,7888,Month-to-month,Credit Card,Yes,1,0,25-36m,0,0,Credit Card,YES,month-to-month,Credit,2021-07-15,2021,7,July,15,Thursday,3,112.829,0.206,170
+C00353,6,137,4804,One year,Electronic Check,Yes,0,1,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2023-11-02,2023,11,November,2,Thursday,4,114.005,0.043,186
+C00354,7,54,1631,One year,Credit Card,Yes,1,0,0-12m,0,1,Credit Card,YES,one_year,Credit,2023-10-03,2023,10,October,3,Tuesday,4,114.005,0.043,186
+C00355,39,170,4762,Month-to-month,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2021-02-15,2021,2,February,15,Monday,1,112.829,0.206,170
+C00356,44,68,1931,Two year,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-09-18,2020,9,September,18,Friday,3,114.111,0.069,144
+C00357,47,46,7361,One year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,one_year,Credit,2020-06-20,2020,6,June,20,Saturday,2,114.005,0.043,186
+C00358,66,184,1534,Month-to-month,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,month-to-month,Electronic,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00359,46,119,656,Month-to-month,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2020-07-20,2020,7,July,20,Monday,3,112.829,0.206,170
+C00360,49,168,4471,Two year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-04-21,2020,4,April,21,Tuesday,2,114.111,0.069,144
+C00361,45,118,4416,Two year,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-08-19,2020,8,August,19,Wednesday,3,114.111,0.069,144
+C00362,5,134,3651,One year,Credit Card,Yes,1,1,0-12m,0,1,Credit Card,YES,one_year,Credit,2023-12-02,2023,12,December,2,Saturday,4,114.005,0.043,186
+C00363,30,138,1585,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-11-12,2021,11,November,12,Friday,4,114.005,0.043,186
+C00364,48,53,7371,Two year,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,two_year,Credit,2020-05-21,2020,5,May,21,Thursday,2,114.111,0.069,144
+C00365,17,24,1389,One year,Bank Transfer,No,0,0,13-24m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-12-07,2022,12,December,7,Wednesday,4,114.005,0.043,186
+C00366,17,124,1196,Month-to-month,Credit Card,No,1,0,13-24m,0,0,Credit Card,NO,month-to-month,Credit,2022-12-07,2022,12,December,7,Wednesday,4,112.829,0.206,170
+C00367,33,101,2979,Two year,Credit Card,Yes,0,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2021-08-14,2021,8,August,14,Saturday,3,114.111,0.069,144
+C00368,10,81,5158,One year,Electronic Check,Yes,1,0,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.005,0.043,186
+C00369,37,58,5083,Month-to-month,Credit Card,No,1,0,37-48m,0,1,Credit Card,NO,month-to-month,Credit,2021-04-16,2021,4,April,16,Friday,2,112.829,0.206,170
+C00370,32,148,2526,Two year,Electronic Check,No,1,0,25-36m,0,1,Electronic Check,NO,two_year,Electronic,2021-09-13,2021,9,September,13,Monday,3,114.111,0.069,144
+C00371,20,49,5058,One year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2022-09-08,2022,9,September,8,Thursday,3,114.005,0.043,186
+C00372,14,27,2388,Two year,Bank Transfer,Yes,0,0,13-24m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2023-03-07,2023,3,March,7,Tuesday,1,114.111,0.069,144
+C00373,57,126,1514,Month-to-month,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2019-08-25,2019,8,August,25,Sunday,3,112.829,0.206,170
+C00374,40,130,5612,One year,Electronic Check,Yes,1,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2021-01-16,2021,1,January,16,Saturday,1,114.005,0.043,186
+C00375,29,20,4628,One year,Bank Transfer,Yes,1,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-12-12,2021,12,December,12,Sunday,4,114.005,0.043,186
+C00376,33,196,2107,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-08-14,2021,8,August,14,Saturday,3,114.005,0.043,186
+C00377,36,192,3483,One year,Electronic Check,No,0,0,25-36m,0,1,Electronic Check,NO,one_year,Electronic,2021-05-16,2021,5,May,16,Sunday,2,114.005,0.043,186
+C00378,31,181,4712,Two year,Bank Transfer,No,1,0,25-36m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2021-10-13,2021,10,October,13,Wednesday,4,114.111,0.069,144
+C00379,41,76,4187,Two year,Bank Transfer,No,1,0,37-48m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2020-12-17,2020,12,December,17,Thursday,4,114.111,0.069,144
+C00380,21,180,3061,One year,Bank Transfer,No,0,0,13-24m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2022-08-09,2022,8,August,9,Tuesday,3,114.005,0.043,186
+C00381,68,67,2144,Two year,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,two_year,Credit,2018-09-29,2018,9,September,29,Saturday,3,114.111,0.069,144
+C00382,67,64,5558,One year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2018-10-29,2018,10,October,29,Monday,4,114.005,0.043,186
+C00383,24,185,1550,Two year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2022-05-11,2022,5,May,11,Wednesday,2,114.111,0.069,144
+C00384,47,187,4343,One year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-06-20,2020,6,June,20,Saturday,2,114.005,0.043,186
+C00385,1,188,7165,Month-to-month,Bank Transfer,No,0,1,0-12m,1,0,Bank Transfer,NO,month-to-month,Bank Transfer,2024-03-31,2024,3,March,31,Sunday,1,112.829,0.206,170
+C00386,25,90,1649,Month-to-month,Credit Card,No,1,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2022-04-11,2022,4,April,11,Monday,2,112.829,0.206,170
+C00387,70,168,2375,One year,Bank Transfer,Yes,0,0,61-72m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2018-07-31,2018,7,July,31,Tuesday,3,114.005,0.043,186
+C00388,42,156,2302,Two year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,two_year,Electronic,2020-11-17,2020,11,November,17,Tuesday,4,114.111,0.069,144
+C00389,42,126,5532,Month-to-month,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,month-to-month,Credit,2020-11-17,2020,11,November,17,Tuesday,4,112.829,0.206,170
+C00390,4,105,2534,Month-to-month,Electronic Check,Yes,0,1,0-12m,0,0,Electronic Check,YES,month-to-month,Electronic,2024-01-01,2024,1,January,1,Monday,1,112.829,0.206,170
+C00391,3,79,1299,One year,Credit Card,No,1,0,0-12m,0,1,Credit Card,NO,one_year,Credit,2024-01-31,2024,1,January,31,Wednesday,1,114.005,0.043,186
+C00392,56,147,253,Month-to-month,Credit Card,Yes,0,0,49-60m,0,1,Credit Card,YES,month-to-month,Credit,2019-09-24,2019,9,September,24,Tuesday,3,112.829,0.206,170
+C00393,6,63,2156,Month-to-month,Credit Card,Yes,1,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2023-11-02,2023,11,November,2,Thursday,4,112.829,0.206,170
+C00394,22,65,1947,Month-to-month,Bank Transfer,Yes,1,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2022-07-10,2022,7,July,10,Sunday,3,112.829,0.206,170
+C00395,61,116,6302,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2019-04-27,2019,4,April,27,Saturday,2,114.005,0.043,186
+C00396,57,134,2241,Month-to-month,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,month-to-month,Electronic,2019-08-25,2019,8,August,25,Sunday,3,112.829,0.206,170
+C00397,5,39,3370,Month-to-month,Credit Card,Yes,0,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2023-12-02,2023,12,December,2,Saturday,4,112.829,0.206,170
+C00398,59,95,7232,Two year,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,two_year,Credit,2019-06-26,2019,6,June,26,Wednesday,2,114.111,0.069,144
+C00399,62,159,446,One year,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2019-03-28,2019,3,March,28,Thursday,1,114.005,0.043,186
+C00400,53,27,4429,Two year,Electronic Check,No,0,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2019-12-23,2019,12,December,23,Monday,4,114.111,0.069,144
+C00401,6,198,6427,Month-to-month,Credit Card,No,1,1,0-12m,1,0,Credit Card,NO,month-to-month,Credit,2023-11-02,2023,11,November,2,Thursday,4,112.829,0.206,170
+C00402,45,199,7564,Month-to-month,Credit Card,Yes,0,0,37-48m,0,1,Credit Card,YES,month-to-month,Credit,2020-08-19,2020,8,August,19,Wednesday,3,112.829,0.206,170
+C00403,69,115,4730,One year,Credit Card,Yes,1,0,61-72m,0,1,Credit Card,YES,one_year,Credit,2018-08-30,2018,8,August,30,Thursday,3,114.005,0.043,186
+C00404,20,37,4631,Month-to-month,Electronic Check,No,0,0,13-24m,0,0,Electronic Check,NO,month-to-month,Electronic,2022-09-08,2022,9,September,8,Thursday,3,112.829,0.206,170
+C00405,25,184,7662,Month-to-month,Credit Card,No,1,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2022-04-11,2022,4,April,11,Monday,2,112.829,0.206,170
+C00406,45,104,2541,Month-to-month,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,month-to-month,Electronic,2020-08-19,2020,8,August,19,Wednesday,3,112.829,0.206,170
+C00407,3,75,3048,One year,Electronic Check,No,0,0,0-12m,0,1,Electronic Check,NO,one_year,Electronic,2024-01-31,2024,1,January,31,Wednesday,1,114.005,0.043,186
+C00408,5,44,7840,One year,Credit Card,No,0,0,0-12m,0,1,Credit Card,NO,one_year,Credit,2023-12-02,2023,12,December,2,Saturday,4,114.005,0.043,186
+C00409,48,46,6056,Month-to-month,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2020-05-21,2020,5,May,21,Thursday,2,112.829,0.206,170
+C00410,48,149,7690,Month-to-month,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,month-to-month,Bank Transfer,2020-05-21,2020,5,May,21,Thursday,2,112.829,0.206,170
+C00411,23,134,4413,One year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,one_year,Electronic,2022-06-10,2022,6,June,10,Friday,2,114.005,0.043,186
+C00412,48,95,1168,One year,Bank Transfer,Yes,0,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2020-05-21,2020,5,May,21,Thursday,2,114.005,0.043,186
+C00413,64,131,3127,Two year,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,two_year,Electronic,2019-01-27,2019,1,January,27,Sunday,1,114.111,0.069,144
+C00414,2,158,3460,Two year,Electronic Check,No,0,0,0-12m,0,1,Electronic Check,NO,two_year,Electronic,2024-03-01,2024,3,March,1,Friday,1,114.111,0.069,144
+C00415,48,87,6197,One year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,one_year,Credit,2020-05-21,2020,5,May,21,Thursday,2,114.005,0.043,186
+C00416,48,151,530,Two year,Credit Card,Yes,0,0,37-48m,0,1,Credit Card,YES,two_year,Credit,2020-05-21,2020,5,May,21,Thursday,2,114.111,0.069,144
+C00417,51,83,7409,Two year,Bank Transfer,Yes,0,0,49-60m,0,1,Bank Transfer,YES,two_year,Bank Transfer,2020-02-21,2020,2,February,21,Friday,1,114.111,0.069,144
+C00418,59,183,4605,One year,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2019-06-26,2019,6,June,26,Wednesday,2,114.005,0.043,186
+C00419,35,113,6754,Month-to-month,Bank Transfer,No,1,0,25-36m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2021-06-15,2021,6,June,15,Tuesday,2,112.829,0.206,170
+C00420,18,53,6260,Month-to-month,Bank Transfer,Yes,0,0,13-24m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2022-11-07,2022,11,November,7,Monday,4,112.829,0.206,170
+C00421,39,146,3886,One year,Bank Transfer,Yes,1,0,37-48m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-02-15,2021,2,February,15,Monday,1,114.005,0.043,186
+C00422,14,158,1718,One year,Bank Transfer,No,1,0,13-24m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2023-03-07,2023,3,March,7,Tuesday,1,114.005,0.043,186
+C00423,5,172,2066,One year,Bank Transfer,No,1,0,0-12m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2023-12-02,2023,12,December,2,Saturday,4,114.005,0.043,186
+C00424,5,93,3720,Month-to-month,Credit Card,Yes,0,1,0-12m,0,0,Credit Card,YES,month-to-month,Credit,2023-12-02,2023,12,December,2,Saturday,4,112.829,0.206,170
+C00425,52,47,7270,Two year,Electronic Check,Yes,0,0,49-60m,0,1,Electronic Check,YES,two_year,Electronic,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00426,54,61,1714,Month-to-month,Bank Transfer,No,1,0,49-60m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-11-23,2019,11,November,23,Saturday,4,112.829,0.206,170
+C00427,34,191,4220,One year,Bank Transfer,Yes,0,0,25-36m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2021-07-15,2021,7,July,15,Thursday,3,114.005,0.043,186
+C00428,3,178,1423,Month-to-month,Credit Card,Yes,1,1,0-12m,1,0,Credit Card,YES,month-to-month,Credit,2024-01-31,2024,1,January,31,Wednesday,1,112.829,0.206,170
+C00429,36,169,7102,One year,Electronic Check,No,1,0,25-36m,0,1,Electronic Check,NO,one_year,Electronic,2021-05-16,2021,5,May,16,Sunday,2,114.005,0.043,186
+C00430,10,21,4968,One year,Electronic Check,No,1,0,0-12m,0,1,Electronic Check,NO,one_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.005,0.043,186
+C00431,70,156,2011,Two year,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,two_year,Credit,2018-07-31,2018,7,July,31,Tuesday,3,114.111,0.069,144
+C00432,62,116,2103,One year,Electronic Check,No,1,0,61-72m,0,1,Electronic Check,NO,one_year,Electronic,2019-03-28,2019,3,March,28,Thursday,1,114.005,0.043,186
+C00433,14,162,325,Two year,Credit Card,Yes,0,0,13-24m,0,1,Credit Card,YES,two_year,Credit,2023-03-07,2023,3,March,7,Tuesday,1,114.111,0.069,144
+C00434,67,21,5850,Two year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,two_year,Electronic,2018-10-29,2018,10,October,29,Monday,4,114.111,0.069,144
+C00435,8,152,499,Month-to-month,Electronic Check,No,0,1,0-12m,1,0,Electronic Check,NO,month-to-month,Electronic,2023-09-03,2023,9,September,3,Sunday,3,112.829,0.206,170
+C00436,29,151,1329,Month-to-month,Bank Transfer,Yes,1,0,25-36m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2021-12-12,2021,12,December,12,Sunday,4,112.829,0.206,170
+C00437,30,100,3098,Month-to-month,Electronic Check,No,0,0,25-36m,0,0,Electronic Check,NO,month-to-month,Electronic,2021-11-12,2021,11,November,12,Friday,4,112.829,0.206,170
+C00438,68,93,3075,Month-to-month,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2018-09-29,2018,9,September,29,Saturday,3,112.829,0.206,170
+C00439,46,76,5865,One year,Electronic Check,No,1,0,37-48m,0,1,Electronic Check,NO,one_year,Electronic,2020-07-20,2020,7,July,20,Monday,3,114.005,0.043,186
+C00440,60,47,6373,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2019-05-27,2019,5,May,27,Monday,2,112.829,0.206,170
+C00441,61,26,3471,One year,Credit Card,No,0,0,61-72m,0,1,Credit Card,NO,one_year,Credit,2019-04-27,2019,4,April,27,Saturday,2,114.005,0.043,186
+C00442,52,70,5784,Two year,Electronic Check,No,0,0,49-60m,0,1,Electronic Check,NO,two_year,Electronic,2020-01-22,2020,1,January,22,Wednesday,1,114.111,0.069,144
+C00443,29,85,5965,Two year,Credit Card,No,0,0,25-36m,0,1,Credit Card,NO,two_year,Credit,2021-12-12,2021,12,December,12,Sunday,4,114.111,0.069,144
+C00444,59,126,6287,One year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-06-26,2019,6,June,26,Wednesday,2,114.005,0.043,186
+C00445,58,150,5290,One year,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,one_year,Credit,2019-07-26,2019,7,July,26,Friday,3,114.005,0.043,186
+C00446,8,168,7608,Two year,Credit Card,No,0,0,0-12m,0,1,Credit Card,NO,two_year,Credit,2023-09-03,2023,9,September,3,Sunday,3,114.111,0.069,144
+C00447,13,190,6568,Month-to-month,Electronic Check,Yes,1,0,13-24m,0,0,Electronic Check,YES,month-to-month,Electronic,2023-04-06,2023,4,April,6,Thursday,2,112.829,0.206,170
+C00448,50,190,6770,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00449,59,165,7758,One year,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2019-06-26,2019,6,June,26,Wednesday,2,114.005,0.043,186
+C00450,15,113,6537,Two year,Electronic Check,No,1,0,13-24m,0,1,Electronic Check,NO,two_year,Electronic,2023-02-05,2023,2,February,5,Sunday,1,114.111,0.069,144
+C00451,64,57,5241,One year,Electronic Check,No,0,0,61-72m,0,1,Electronic Check,NO,one_year,Electronic,2019-01-27,2019,1,January,27,Sunday,1,114.005,0.043,186
+C00452,19,192,2908,One year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,one_year,Credit,2022-10-08,2022,10,October,8,Saturday,4,114.005,0.043,186
+C00453,36,67,4566,Month-to-month,Electronic Check,No,1,0,25-36m,0,0,Electronic Check,NO,month-to-month,Electronic,2021-05-16,2021,5,May,16,Sunday,2,112.829,0.206,170
+C00454,68,24,3316,One year,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,one_year,Bank Transfer,2018-09-29,2018,9,September,29,Saturday,3,114.005,0.043,186
+C00455,10,34,5589,Month-to-month,Credit Card,No,0,1,0-12m,0,0,Credit Card,NO,month-to-month,Credit,2023-07-05,2023,7,July,5,Wednesday,3,112.829,0.206,170
+C00456,1,30,6242,Two year,Bank Transfer,No,0,0,0-12m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2024-03-31,2024,3,March,31,Sunday,1,114.111,0.069,144
+C00457,31,160,5208,One year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2021-10-13,2021,10,October,13,Wednesday,4,114.005,0.043,186
+C00458,1,186,622,Two year,Electronic Check,Yes,1,1,0-12m,0,1,Electronic Check,YES,two_year,Electronic,2024-03-31,2024,3,March,31,Sunday,1,114.111,0.069,144
+C00459,53,102,7501,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2019-12-23,2019,12,December,23,Monday,4,112.829,0.206,170
+C00460,28,187,3207,One year,Electronic Check,Yes,0,0,25-36m,0,1,Electronic Check,YES,one_year,Electronic,2022-01-11,2022,1,January,11,Tuesday,1,114.005,0.043,186
+C00461,49,80,3534,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-04-21,2020,4,April,21,Tuesday,2,112.829,0.206,170
+C00462,40,158,4093,One year,Electronic Check,Yes,0,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2021-01-16,2021,1,January,16,Saturday,1,114.005,0.043,186
+C00463,56,143,6530,One year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2019-09-24,2019,9,September,24,Tuesday,3,114.005,0.043,186
+C00464,10,168,5667,One year,Electronic Check,Yes,1,1,0-12m,0,1,Electronic Check,YES,one_year,Electronic,2023-07-05,2023,7,July,5,Wednesday,3,114.005,0.043,186
+C00465,63,125,6204,Month-to-month,Bank Transfer,No,0,0,61-72m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2019-02-26,2019,2,February,26,Tuesday,1,112.829,0.206,170
+C00466,38,59,3970,One year,Credit Card,No,0,0,37-48m,0,1,Credit Card,NO,one_year,Credit,2021-03-17,2021,3,March,17,Wednesday,1,114.005,0.043,186
+C00467,46,37,5635,Two year,Electronic Check,No,0,0,37-48m,0,1,Electronic Check,NO,two_year,Electronic,2020-07-20,2020,7,July,20,Monday,3,114.111,0.069,144
+C00468,23,23,4012,One year,Electronic Check,Yes,1,0,13-24m,0,1,Electronic Check,YES,one_year,Electronic,2022-06-10,2022,6,June,10,Friday,2,114.005,0.043,186
+C00469,53,146,6760,One year,Bank Transfer,Yes,1,0,49-60m,0,1,Bank Transfer,YES,one_year,Bank Transfer,2019-12-23,2019,12,December,23,Monday,4,114.005,0.043,186
+C00470,6,115,4534,Month-to-month,Bank Transfer,Yes,1,1,0-12m,0,0,Bank Transfer,YES,month-to-month,Bank Transfer,2023-11-02,2023,11,November,2,Thursday,4,112.829,0.206,170
+C00471,2,194,5397,Month-to-month,Electronic Check,Yes,0,1,0-12m,1,0,Electronic Check,YES,month-to-month,Electronic,2024-03-01,2024,3,March,1,Friday,1,112.829,0.206,170
+C00472,52,55,2628,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-01-22,2020,1,January,22,Wednesday,1,112.829,0.206,170
+C00473,45,187,1946,One year,Electronic Check,Yes,0,0,37-48m,0,1,Electronic Check,YES,one_year,Electronic,2020-08-19,2020,8,August,19,Wednesday,3,114.005,0.043,186
+C00474,13,106,5999,Two year,Credit Card,No,1,0,13-24m,0,1,Credit Card,NO,two_year,Credit,2023-04-06,2023,4,April,6,Thursday,2,114.111,0.069,144
+C00475,19,82,7583,Month-to-month,Credit Card,Yes,0,0,13-24m,0,0,Credit Card,YES,month-to-month,Credit,2022-10-08,2022,10,October,8,Saturday,4,112.829,0.206,170
+C00476,44,24,6003,Two year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,two_year,Credit,2020-09-18,2020,9,September,18,Friday,3,114.111,0.069,144
+C00477,14,131,903,Two year,Electronic Check,Yes,1,0,13-24m,0,1,Electronic Check,YES,two_year,Electronic,2023-03-07,2023,3,March,7,Tuesday,1,114.111,0.069,144
+C00478,29,117,3187,Two year,Electronic Check,Yes,1,0,25-36m,0,1,Electronic Check,YES,two_year,Electronic,2021-12-12,2021,12,December,12,Sunday,4,114.111,0.069,144
+C00479,32,59,4807,Month-to-month,Credit Card,No,1,0,25-36m,0,0,Credit Card,NO,month-to-month,Credit,2021-09-13,2021,9,September,13,Monday,3,112.829,0.206,170
+C00480,11,160,4666,Two year,Credit Card,No,0,1,0-12m,0,1,Credit Card,NO,two_year,Credit,2023-06-05,2023,6,June,5,Monday,2,114.111,0.069,144
+C00481,69,58,3105,One year,Electronic Check,Yes,0,0,61-72m,0,1,Electronic Check,YES,one_year,Electronic,2018-08-30,2018,8,August,30,Thursday,3,114.005,0.043,186
+C00482,32,199,5789,Month-to-month,Electronic Check,Yes,0,0,25-36m,0,0,Electronic Check,YES,month-to-month,Electronic,2021-09-13,2021,9,September,13,Monday,3,112.829,0.206,170
+C00483,13,189,6302,Two year,Bank Transfer,No,0,0,13-24m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2023-04-06,2023,4,April,6,Thursday,2,114.111,0.069,144
+C00484,27,147,7103,Two year,Credit Card,Yes,1,0,25-36m,0,1,Credit Card,YES,two_year,Credit,2022-02-10,2022,2,February,10,Thursday,1,114.111,0.069,144
+C00485,50,74,7599,Month-to-month,Credit Card,No,1,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00486,66,67,6774,Month-to-month,Bank Transfer,No,1,0,61-72m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00487,57,165,5425,Month-to-month,Credit Card,No,0,0,49-60m,0,1,Credit Card,NO,month-to-month,Credit,2019-08-25,2019,8,August,25,Sunday,3,112.829,0.206,170
+C00488,9,72,2417,Month-to-month,Electronic Check,Yes,1,1,0-12m,0,0,Electronic Check,YES,month-to-month,Electronic,2023-08-04,2023,8,August,4,Friday,3,112.829,0.206,170
+C00489,66,156,677,Month-to-month,Credit Card,Yes,0,0,61-72m,0,1,Credit Card,YES,month-to-month,Credit,2018-11-28,2018,11,November,28,Wednesday,4,112.829,0.206,170
+C00490,56,52,4061,One year,Electronic Check,Yes,1,0,49-60m,0,1,Electronic Check,YES,one_year,Electronic,2019-09-24,2019,9,September,24,Tuesday,3,114.005,0.043,186
+C00491,44,30,4695,One year,Credit Card,Yes,1,0,37-48m,0,1,Credit Card,YES,one_year,Credit,2020-09-18,2020,9,September,18,Friday,3,114.005,0.043,186
+C00492,54,123,7652,Month-to-month,Electronic Check,No,1,0,49-60m,0,1,Electronic Check,NO,month-to-month,Electronic,2019-11-23,2019,11,November,23,Saturday,4,112.829,0.206,170
+C00493,2,114,5468,One year,Credit Card,Yes,1,0,0-12m,0,1,Credit Card,YES,one_year,Credit,2024-03-01,2024,3,March,1,Friday,1,114.005,0.043,186
+C00494,68,128,2102,Month-to-month,Electronic Check,Yes,1,0,61-72m,0,1,Electronic Check,YES,month-to-month,Electronic,2018-09-29,2018,9,September,29,Saturday,3,112.829,0.206,170
+C00495,22,164,2339,One year,Credit Card,No,0,0,13-24m,0,1,Credit Card,NO,one_year,Credit,2022-07-10,2022,7,July,10,Sunday,3,114.005,0.043,186
+C00496,50,128,6970,Month-to-month,Credit Card,Yes,1,0,49-60m,0,1,Credit Card,YES,month-to-month,Credit,2020-03-22,2020,3,March,22,Sunday,1,112.829,0.206,170
+C00497,2,49,5917,Two year,Bank Transfer,No,1,0,0-12m,0,1,Bank Transfer,NO,two_year,Bank Transfer,2024-03-01,2024,3,March,1,Friday,1,114.111,0.069,144
+C00498,46,198,2158,Month-to-month,Bank Transfer,No,0,0,37-48m,0,1,Bank Transfer,NO,month-to-month,Bank Transfer,2020-07-20,2020,7,July,20,Monday,3,112.829,0.206,170
+C00499,1,185,5755,Two year,Credit Card,Yes,1,1,0-12m,0,1,Credit Card,YES,two_year,Credit,2024-03-31,2024,3,March,31,Sunday,1,114.111,0.069,144
+C00500,27,181,4292,Month-to-month,Bank Transfer,No,1,0,25-36m,0,0,Bank Transfer,NO,month-to-month,Bank Transfer,2022-02-10,2022,2,February,10,Thursday,1,112.829,0.206,170
